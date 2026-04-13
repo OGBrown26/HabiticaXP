@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@remnote/plugin-sdk": "latest",
-    "axios": "^1.8.4",
+    "axios": "^1.15.0",
     "node-fetch": "^2.7.0",
     "react": "^17.0.2",
     "react-dom": "^17.0.2",
