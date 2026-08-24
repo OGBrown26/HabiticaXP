@@ -95,6 +95,9 @@ async function onActivate(plugin: ReactRNPlugin) {
       headers: {
         'x-api-user': userId,
         'x-api-key': apiKey,
+        // Habitica rejects authenticated requests without this header
+        // (enforced since late July 2025). Format: "UserID-appname".
+        'x-client': `${userId}-RemNoteHabiticaXP`,
         'Content-Type': 'application/json'
       }
     };
